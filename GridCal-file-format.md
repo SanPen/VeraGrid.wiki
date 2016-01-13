@@ -17,6 +17,8 @@ Overall the format of the tabs Bus, Gen and Branch is the same as the one you en
 
 Another thing to note is that the bus numbering starts in zero as Python is Zero-based. When a MatPower file is imported into GridCal the indexing is correctly converted from one base to zero base.
 
+If any of the `bus`, `gen` or `branch` structures contains less columns than the program expected those will be filled by the software. Likewise the only mandatory tabs are `Conf`, `bus`, `branch` and `gen`.
+
 See [This file](https://github.com/SanPen/GridCal/blob/master/IEEE_30BUS_profiles.xls) as an example.
 
 ## Configuration variables
