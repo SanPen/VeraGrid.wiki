@@ -10,4 +10,4 @@ Because it is oriented for research it already contains cutting edge algorithms,
 
 If you're doing a PhD or a Master thesis and you need to develop with GridCal, let us know!
 
-For more information, visit the [project page.](http://sanpen.github.io/GridCal. )
+For more information, visit the [project page.](http://sanpen.github.io/GridCal/)
