@@ -19,28 +19,35 @@ Another thing to note is that the bus numbering starts in zero as Python is Zero
 
 ## Configuration variables
 
+This is a list where the first row contains the headers:
+
+- `property`
+- `value`
+
+And the rest of the rows are the variables and their values.
+
 ## Buses information
 
-- `bus_i`
-- `type`
-- `Pd`
-- `Qd`
-- `Gs`
-- `Bs`
-- `area`
-- `Vm`
-- `Va`
-- `baseKV`
-- `zone`
-- `Vmax`
-- `Vmin`
-- `LaM_P`
-- `LaM_Q`
-- `Mu_Vmax`
-- `Mu_Vmin`
-- `Bus_X`
-- `Bus_Y`
-- `Collapsed`
+- `bus_i`  bus number (1 to 29997)
+- `type`   bus type (1 = PQ, 2 = PV, 3 = refference, 4 = isolated)
+- `Pd`     real power demand (MW)
+- `Qd`     reactive power demand (MVAr)
+- `Gs`     shunt conductance (MW at V = 1.0 p.u.)
+- `Bs`     shunt susceptance (MVAr at V = 1.0 p.u.)
+- `area`   area number, 1-100
+- `Vm`     voltage magnitude (p.u.)
+- `Va`     voltage angle (degrees)
+- `baseKV` base voltage (kV)
+- `zone`   loss zone (1-999)
+- `Vmax`   maximum voltage magnitude (p.u.)
+- `Vmin`   minimum voltage magnitude (p.u.)
+- `LaM_P`  Lagrange multiplier on real power mismatch (u/MW)
+- `LaM_Q`  Lagrange multiplier on reactive power mismatch (u/MVAr)
+- `Mu_Vmax` Kuhn-Tucker multiplier on upper voltage limit (u/p.u.)
+- `Mu_Vmin` Kuhn-Tucker multiplier on lower voltage limit (u/p.u.)
+- `Bus_X`  Bus X position on the representation screen
+- `Bus_Y`  Bus Y position on the representation screen
+- `Collapsed` Is the bus in a voltage collapsed state?
 
 
 
