@@ -1,6 +1,8 @@
-Welcome to the GridCal wiki!
+# Welcome to GridCal wiki!
 
-GridCal is the evolution of PyPower (Matpower for Python)
+**GridCal** is the abbreviation of Grid Calculator.
+
+Is based on PyPower (Matpower for Python), which is extended and turned into an object oriented solver.
 
 It is a power systems software oriented to do research: [Whatch the video](https://youtu.be/O6lv-d8z39k)
 
