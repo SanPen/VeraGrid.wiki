@@ -13,7 +13,8 @@ You'll need a version of Python 3 installed on your system with the following pa
 * Numba
 
 ## Windows:
-THe standard Anaconda distribution works out of the box.
+The standard Anaconda distribution works out of the box.
+Otherwise install the listed packages in your Python distribution using `pip`.
 
 ## Linux:
 I have experience in Ubuntu only, but you should be available to install everything from the package manager.
