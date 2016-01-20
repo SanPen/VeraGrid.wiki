@@ -16,7 +16,7 @@ You'll need a version of Python 3 installed on your system with the following pa
 The standard Anaconda distribution works out of the box.
 Otherwise install the listed packages in your Python distribution using `pip`.
 
-### Stand-Alone Python + Gridcal installation
+### Stand-alone Python + Gridcal installation
 * Download the anaconda installer from [here.](https://www.continuum.io/downloads) Pick the python 3.x version in 64 bits.
 * Install python in a separated folder. Do not mark the installation for all the users nor to ass it to the PATH.
 * Copy Gridcal on the same folder where the Anaconda Python was installed.
