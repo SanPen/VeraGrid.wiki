@@ -20,6 +20,7 @@ Otherwise install the listed packages in your Python distribution using `pip`.
 * Download the anaconda installer from [here.](https://www.continuum.io/downloads) Pick the python 3.x version in 64 bits.
 * Install python in a separated folder. Do not mark the installation for all the users nor to ass it to the PATH.
 * Once installed, create a `.bat` file containing `.\Anaconda\python .\GridCal\main_gui.py`
+* Gridcal is executable by double-clicking the `.bat` file.
 
 ## Linux:
 I have experience in Ubuntu only, but you should be available to install everything from the package manager.
