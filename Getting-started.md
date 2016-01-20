@@ -26,5 +26,9 @@ Otherwise install the listed packages in your Python distribution using `pip`.
 ## Linux:
 I have experience in Ubuntu only, but you should be available to install everything from the package manager.
 
+* The stand-alone instructions are valid for Linux only that instead of a `.bat` file it must be a `.sh` file
+
 ## OSX:
 Since I don't have an apple system I have no clue, but if you manage to install the Anaconda python distribution you should be good.
+
+* The stand-alone instructions should be valid for OSX only that instead of a `.bat` file it must be a `.sh` file
