@@ -29,6 +29,40 @@ I have experience in Ubuntu only, but you should be available to install everyth
 
 * The stand-alone instructions are valid for Linux only that instead of a `.bat` file it must be a `.sh` file
 
+### Getting to install Numba
+
+Following [this](http://stackoverflow.com/questions/28782512/getting-python-numba-working-on-ubuntu-14-10-or-fedora-21-with-python-2-7) link the commands to install Numba on linux systems are:
+
+Ubuntu 14.04
+
+`sudo apt-get install zlib1g zlib1g-dev libedit2 libedit-dev llvm-3.6 llvm-3.6-dev llvm-dev`
+
+`pip3 install enum34 funcsigs`
+
+`LLVM_CONFIG=/usr/bin/llvm-config-3.6 pip3 install llvmlite`
+
+`LLVM_CONFIG=/usr/bin/llvm-config-3.6 pip3 install numba`
+
+Ubuntu 14.10
+
+`sudo apt-get install zlib1g zlib1g-dev libedit libedit-dev llvm-3.5 llvm-3.5-dev llvm-dev`
+
+`pip3 install enum34 funcsigs`
+
+`LLVM_CONFIG=/usr/bin/llvm-config-3.5 pip3 install llvmlite`
+
+`LLVM_CONFIG=/usr/bin/llvm-config-3.5 pip3 install numba`
+
+Ubuntu 15.04
+
+`sudo apt-get install zlib1g zlib1g-dev libedit2 libedit-dev llvm-3.6 llvm-3.6-dev llvm-dev`
+
+`pip3 install enum34 funcsigs`
+
+`LLVM_CONFIG=/usr/bin/llvm-config-3.6 pip3 install llvmlite`
+
+`LLVM_CONFIG=/usr/bin/llvm-config-3.6 pip3 install numba`
+
 ## OSX:
 Since I don't have an apple system I have no clue, but if you manage to install the Anaconda python distribution you should be good.
 
