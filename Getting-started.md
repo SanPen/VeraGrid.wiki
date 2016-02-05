@@ -6,7 +6,7 @@ You'll need a version of Python 3 installed on your system with the following pa
 * Scipy
 * Scikit-learn
 * NetworkX
-* Pandas
+* Pandas (make sure you have the latest version)
 * xlwt
 * xlsxwriter
 * Matplotlib
