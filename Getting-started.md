@@ -11,7 +11,7 @@ You'll need a version of Python 3 installed on your system with the following pa
 * xlsxwriter
 * Matplotlib
 * Numba
-* pyQt
+* PyQt4
 
 ## Windows:
 The standard Anaconda distribution works out of the box.
