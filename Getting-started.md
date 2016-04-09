@@ -3,7 +3,7 @@
 You'll need a version of Python 3 installed on your system with the following packages:
 
 * Numpy
-* Scipy
+* Scipy (version 0.17 at least. The simplex solver `linprog` is provided since 2015)
 * Scikit-learn
 * NetworkX
 * Pandas (make sure you have the latest version)
@@ -28,6 +28,21 @@ Otherwise install the listed packages in your Python distribution using `pip`.
 I have experience in Ubuntu only, but you should be available to install everything from the package manager.
 
 * The stand-alone instructions are valid for Linux only that instead of a `.bat` file it must be a `.sh` file
+
+### Updating Numpy and Scipy
+You will be asked for the BLAS/LAPACK libraries and for a FORTRAN compiler, for that do:
+
+`sudo apt-get install gfortran libblas-dev liblapack-dev`
+
+Then try upgrading the Python3 Numpy and Scipy packages
+
+`sudo pip3 install --upgrade numpy`
+
+`sudo pip3 install --upgrade scipy`
+
+
+Somehow the Pip3 version installed from the Ubuntu repositories might not be able handle Numpy/Scipy updates. In that case we need to update the Pip3 command first:
+`sudo easy_install3 -U pip3` 
 
 ### Getting to install Numba
 
