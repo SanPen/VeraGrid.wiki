@@ -46,6 +46,8 @@ Somehow the Pip3 version installed from the Ubuntu repositories might not be abl
 
 ### Getting to install Numba
 
+This instructions are to install the numba package in linux systems using the python 3 packages provided by the distribution. If you don't manage to install it, you can always install the Anaconda python distribution on your linux system and it'll be all there without having to install any new package.
+
 Following [this](http://stackoverflow.com/questions/28782512/getting-python-numba-working-on-ubuntu-14-10-or-fedora-21-with-python-2-7) link the commands to install Numba on linux systems are:
 
 Ubuntu 14.04
@@ -78,7 +80,26 @@ Ubuntu 15.04
 
 `LLVM_CONFIG=/usr/bin/llvm-config-3.6 pip3 install numba`
 
+Ubuntu 16.04 (LTS)
+
+`sudo apt-get install zlib1g zlib1g-dev libedit2 libedit-dev llvm-3.7 llvm-3.7-dev llvm-3.7-runtime llvm-3.7-tools`
+`sudo pip3 install enum34 funcsigs`
+
+Then we need to install llvmlite from the source :(
+
+`git clone https://github.com/numba/llvmlite`
+
+`cd llvmlite/`
+
+`sudo ch -c "LLVM_CONFIG=/usr/bin/config-3.7 python3 setup.py build"`
+
+`sudo sh -c "LLVM_CONFIG=/usr/bin/llvm-config-3.7 python3 setup.py install"`
+
+Finally
+
+`sudo pip3 install numba`
+
 ## OSX:
 Since I don't have an apple system I have no clue, but if you manage to install the Anaconda python distribution you should be good.
 
-* The stand-alone instructions should be valid for OSX only that instead of a `.bat` file it must be a `.sh` file
+* The stand-alone instructions should be valid for OSX, only that instead of a `.bat` file it must be a `.sh` file.
