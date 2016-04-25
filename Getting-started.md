@@ -50,7 +50,7 @@ This instructions are to install the numba package in linux systems using the py
 
 Following [this](http://stackoverflow.com/questions/28782512/getting-python-numba-working-on-ubuntu-14-10-or-fedora-21-with-python-2-7) link the commands to install Numba on linux systems are:
 
-Ubuntu 14.04
+**Ubuntu 14.04**
 
 `sudo apt-get install zlib1g zlib1g-dev libedit2 libedit-dev llvm-3.6 llvm-3.6-dev llvm-dev`
 
@@ -60,7 +60,7 @@ Ubuntu 14.04
 
 `LLVM_CONFIG=/usr/bin/llvm-config-3.6 pip3 install numba`
 
-Ubuntu 14.10
+**Ubuntu 14.10**
 
 `sudo apt-get install zlib1g zlib1g-dev libedit libedit-dev llvm-3.5 llvm-3.5-dev llvm-dev`
 
@@ -70,7 +70,7 @@ Ubuntu 14.10
 
 `LLVM_CONFIG=/usr/bin/llvm-config-3.5 pip3 install numba`
 
-Ubuntu 15.04
+**Ubuntu 15.04**
 
 `sudo apt-get install zlib1g zlib1g-dev libedit2 libedit-dev llvm-3.6 llvm-3.6-dev llvm-dev`
 
@@ -80,7 +80,7 @@ Ubuntu 15.04
 
 `LLVM_CONFIG=/usr/bin/llvm-config-3.6 pip3 install numba`
 
-Ubuntu 16.04 (LTS)
+**Ubuntu 15.10 and 16.04 (LTS)**
 
 `sudo apt-get install zlib1g zlib1g-dev libedit2 libedit-dev llvm-3.7 llvm-3.7-dev llvm-3.7-runtime llvm-3.7-tools`
 `sudo pip3 install enum34 funcsigs`
