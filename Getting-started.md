@@ -84,6 +84,7 @@ Following [this](http://stackoverflow.com/questions/28782512/getting-python-numb
 **Ubuntu 15.10 and 16.04 (LTS)**
 
 `sudo apt-get install zlib1g zlib1g-dev libedit2 libedit-dev llvm-3.7 llvm-3.7-dev llvm-3.7-runtime llvm-3.7-tools`
+
 `sudo pip3 install enum34 funcsigs`
 
 Then we need to install llvmlite from the source :(
