@@ -8,6 +8,7 @@ You'll need a version of Python 3 installed on your system with the following pa
 * NetworkX
 * Pandas (make sure you have the latest version)
 * xlwt
+* xlrd
 * xlsxwriter
 * Matplotlib
 * Numba
