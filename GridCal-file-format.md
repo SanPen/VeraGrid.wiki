@@ -1,5 +1,7 @@
 # General
 
+Consider watching [this](https://youtu.be/zDe4uyR3GqY) tutorial before continuing.
+
 The GridCal file is a simple excel file (`.xls` or `.xlsx`)
 Different tabs contain the diferent types of information:
 
