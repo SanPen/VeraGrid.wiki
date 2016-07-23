@@ -19,6 +19,7 @@ On your system you'll need a version of Python 3 installed on your system with t
 ## Windows:
 The standard Anaconda distribution works out of the box.
 Otherwise install the listed packages in your Python distribution using `pip`.
+i.e. in the system command prompt, type `pip install <package name>`
 
 ### Stand-alone Python + Gridcal installation
 * Download the anaconda installer from [here.](https://www.continuum.io/downloads) Pick the python 3.x version in 64 bits.
