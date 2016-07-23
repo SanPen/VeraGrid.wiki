@@ -34,7 +34,7 @@ And the rest of the rows are the variables and their values.
 
 ## Buses information
 
-- `bus_i`  bus number (1 to 29997)
+- `bus_i`  bus number (0 to 29997)
 - `type`   bus type (1 = PQ, 2 = PV, 3 = refference, 4 = isolated)
 - `Pd`     real power demand (MW)
 - `Qd`     reactive power demand (MVAr)
