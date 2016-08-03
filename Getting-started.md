@@ -30,7 +30,7 @@ i.e. in the system command prompt, type `pip install <package name>`
 * Gridcal is executable by double-clicking the `.bat` file. Should work out of the box.
 
 ## Linux:
-I have experience in Ubuntu only, but you should be available to install everything from the package manager.
+I have experience in Ubuntu only, but you should be able to install everything from the package manager.
 
 * The stand-alone instructions are valid for Linux only that instead of a `.bat` file it must be a `.sh` file
 
