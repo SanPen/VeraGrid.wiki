@@ -2,7 +2,7 @@
 
 Consider viewing the [Zero tutorial](https://youtu.be/59W_rqimB6w) that explains how to clone the repository and run the software.
 
-On your system you'll need a version of Python 3 installed on your system with the following packages:
+On your system you'll need a version of Python 3 installed with the following packages:
 
 * Numpy
 * Scipy (version 0.17 at least. The simplex solver `linprog` is provided since 2015)
