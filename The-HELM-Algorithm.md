@@ -1,0 +1,13 @@
+# Holomorphic Embedding Power Flow
+
+First introduced by Antonio Trias in 2012, promises to be a non-divergent power flow method.
+Trias originally developed a version with no voltage controlled nodes (PV), in which the convergence properties are excellent.
+
+The version programmed in the file `HelmVect.py` has been adapted from the master thesis of Muthu Kumar Subramanian at the Arizona State University. This version includes a formulation of the voltage controlled nodes. My experience indicates that the introduction of the PV control deteriorates the convergence properties of the holomorphic embedding method. However, in many cases, it is the best approximation to a solution. especially when Newton-Raphson does not provide one.
+
+The `HelmVect.py` file contains a vectorized version of the algorithm. This means that the execution in python is much faster that the version that uses loops.
+
+## Concepts
+
+All the power flow algorithms until the HELM method was introduced were iterative and recursive. The helm method is iterative but not recursive. A simple way to think of this is that traditional power flow methods are exploratory, while the HELM method is a planned journey. In theory the HELM method is superior, but in practice the numerical degeneration makes it less ideal.
+
