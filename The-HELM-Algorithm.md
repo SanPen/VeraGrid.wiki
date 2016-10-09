@@ -13,4 +13,4 @@ All the power flow algorithms until the HELM method was introduced were iterativ
 
 The fundamental idea of the recursive algorithms is that given a voltage initial point (1 p.u. at every node, usually) the algorithm explores the surroundings of the initial point until a suitable voltage solution is reached or no solution at all is found because the initial point is supposed to be "far" from the solution.
 
-![](http://bit.ly/2e1wQND)
+On the HELM methods, we form a "curve" that departures from a known mathematically exact solution that is obtained from solving the grid with no power injections. This is possible because with no power injections, the grid equations become linear and straight forward to solve. But of course we want a solution for when the power injections are present, so that is the arriving state. That "curve" is best approximated by a Padè approximation. To compute the Padè approximation we need to compute coefficient of the unknown variables, in our case the voltage (and posibly the reactive power)
