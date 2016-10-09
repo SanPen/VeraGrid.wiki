@@ -13,6 +13,4 @@ All the power flow algorithms until the HELM method was introduced were iterativ
 
 The fundamental idea of the recursive algorithms is that given a voltage initial point (1 p.u. at every node, usually) the algorithm explores the surroundings of the initial point until a suitable voltage solution is reached or no solution at all is found because the initial point is supposed to be "far" from the solution.
 
-$$
-Y x V = (S/V)^*
-$$
+$Y x V = (S/V)^*$
