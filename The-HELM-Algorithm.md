@@ -20,3 +20,5 @@ The HELM formulation consists in the derivation of formulas that enable the calc
 All this sounds very strange, but it works ;)
 
 If you want to get familiar with this concept, you should read about the homotopy concept. In practice the continuation power flow does the same as the HELM algorithm, it takes a known solution and changes the loading factors until a solution for another state is reached.
+
+Check the documentation to see the formulas (unfortunately I cannot display formulas using markup...)
