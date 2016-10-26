@@ -5,7 +5,7 @@ Trias originally developed a version with no voltage controlled nodes (PV), in w
 
 The version programmed in the file `HelmVect.py` has been adapted from the master thesis of Muthu Kumar Subramanian at the Arizona State University. This version includes a formulation of the voltage controlled nodes. My experience indicates that the introduction of the PV control deteriorates the convergence properties of the holomorphic embedding method. However, in many cases, it is the best approximation to a solution. especially when Newton-Raphson does not provide one.
 
-The `HelmVect.py` file contains a vectorized version of the algorithm. This means that the execution in python is much faster that the version that uses loops.
+The `HelmVect.py` file contains a vectorized version of the algorithm. This means that the execution in python is much faster than the version that uses loops.
 
 ## Concepts
 
