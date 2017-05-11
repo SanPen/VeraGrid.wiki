@@ -2,7 +2,7 @@
 
 **GridCal** is the abbreviation of Grid Calculator.
 
-![](https://github.com/SanPen/GridCal/blob/master/GridCal.png)
+![](https://github.com/SanPen/GridCal/blob/master/pics/GridCal.png)
 
 Is based on PyPower (Matpower for Python), which is extended and turned into an object oriented solver.
 
