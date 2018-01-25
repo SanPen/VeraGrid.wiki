@@ -3,9 +3,9 @@
 First introduced by Antonio Trias in 2012, promises to be a non-divergent power flow method.
 Trias originally developed a version with no voltage controlled nodes (PV), in which the convergence properties are excellent.
 
-The version programmed in the file `HelmVect.py` has been adapted from the master thesis of Muthu Kumar Subramanian at the Arizona State University. This version includes a formulation of the voltage controlled nodes. My experience indicates that the introduction of the PV control deteriorates the convergence properties of the holomorphic embedding method. However, in many cases, it is the best approximation to a solution. especially when Newton-Raphson does not provide one.
+The version programmed in the file [`HelmVect_ASU.py`](https://github.com/SanPen/GridCal/blob/master/UnderDevelopment/research/HelmVect_ASU.py) has been adapted from the master thesis of Muthu Kumar Subramanian at the Arizona State University. This version includes a formulation of the voltage controlled nodes. My experience indicates that the introduction of the PV control deteriorates the convergence properties of the holomorphic embedding method. However, in many cases, it is the best approximation to a solution. especially when Newton-Raphson does not provide one.
 
-The `HelmVect.py` file contains a vectorized version of the algorithm. This means that the execution in python is much faster than the version that uses loops.
+The [`HelmVect_ASU.py`](https://github.com/SanPen/GridCal/blob/master/UnderDevelopment/research/HelmVect_ASU.py) file contains a vectorized version of the algorithm. This means that the execution in python is much faster than the version that uses loops. There are other versions of the algorithm in that folder as well.
 
 ## Concepts
 
@@ -22,3 +22,8 @@ All this sounds very strange, but it works ;)
 If you want to get familiar with this concept, you should read about the homotopy concept. In practice the continuation power flow does the same as the HELM algorithm, it takes a known solution and changes the loading factors until a solution for another state is reached.
 
 Check the documentation to see the formulas (unfortunately I cannot display formulas using markup...)
+
+## Note on the PV nodes implementation
+Up to the date, I have not seen any formulation on the literature (IEEE papers, of PhD/MSc thesis) that can compete with Newton-Raphson / Levenberg-Marquardt. All of them exhibit degradation in the convergence properties.
+
+To be continued...
