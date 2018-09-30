@@ -1,5 +1,7 @@
 This example shows how to define a circuit from scratch using GridCal as a library.
 
+![Lynn 5 buses](https://github.com/SanPen/GridCal/blob/master/Tutorials/lynn_5_bus.svg)
+
 ## Define the circuit
 A circuit contains all the grid information regardless of the islands formed or the amount of devices
 
