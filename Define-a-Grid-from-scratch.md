@@ -75,6 +75,8 @@ grid.add_load(bus5, Load(power=complex(50, 20)))
 
 ## Add the generators
 
+In GridCal you do not need to set a Slack bus specifically. Instead you can just add Generators to the buses and GridCal will pick the largest generator if no slack bus has been defined.
+
 ```
 g1 = ControlledGenerator(name='gen',
                          active_power=0.0,  # Active power in MW, since this generator is used to set the slack , is 0
