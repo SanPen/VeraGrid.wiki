@@ -1,3 +1,4 @@
+This example shows how to define a circuit from scratch using GridCal as a library.
 
 ## Define the circuit
 A circuit contains all the grid information regardless of the islands formed or the amount of devices
