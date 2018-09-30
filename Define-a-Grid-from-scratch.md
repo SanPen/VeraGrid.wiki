@@ -1,4 +1,3 @@
-# Define a Grid from scratch
 
 ## Define the circuit
 A circuit contains all the grid information regardless of the islands formed or the amount of devices
