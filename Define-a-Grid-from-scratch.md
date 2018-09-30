@@ -95,6 +95,9 @@ grid.add_controlled_generator(bus1, g1)
 
 ## Add the lines
 
+GridCal implements a generic Pi-model of the lines, transformer, switches, etc.
+So whenever you want to define a line or transformer you just call the Branch object and then define the object type tag.
+
 ```
 br1 = Branch(bus_from=bus1,
              bus_to=bus2,
